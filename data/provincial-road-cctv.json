@@ -1,11 +1,11 @@
 {
    "metadata" : {
       "authorityCode" : "THB",
-      "generatedAt" : "2026-11-28T02:00:12Z",
+      "generatedAt" : "2026-11-29T00:40:17Z",
       "skipped" : 0,
       "source" : "交通部公路局",
       "sourceUpdateInterval" : "86400",
-      "sourceUpdateTime" : "2026-11-28T09:10:07+08:00",
+      "sourceUpdateTime" : "2026-11-29T08:10:09+08:00",
       "sourceUrl" : "https://cctv-maintain.thb.gov.tw/opendataCCTVs.xml",
       "total" : 2358
    },
