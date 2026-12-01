@@ -1,9 +1,12 @@
-name: 更新水利署 CCTV 資料
+name: 由專案內原始檔產生水利署 CCTV JSON
 
 on:
-  # 每小時第 17 分執行
-  schedule:
-    - cron: "17 * * * *"
+  # 本機腳本推送新的原始檔後自動轉換
+  push:
+    branches:
+      - main
+    paths:
+      - "raw/wra-open-data.json"
 
   # 允許手動測試
   workflow_dispatch:
@@ -30,42 +33,22 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: 下載水利署開放資料
+      - name: 檢查專案內的原始檔
         shell: bash
         run: |
           set -euo pipefail
 
-          API_URL='https://opendata.wra.gov.tw/api/v2/f71b74eb-cbe5-42c6-8be5-7500450e7db0?format=JSON&sort=_importdate%20asc&limit=1000'
+          if [ ! -s ../raw/wra-open-data.json ]; then
+            echo "::error::找不到 raw/wra-open-data.json 或檔案是空的。"
+            exit 1
+          fi
 
-          for ATTEMPT in 1 2 3 4 5; do
-            echo "下載嘗試：$ATTEMPT"
-            rm -f wra-open-data.json
+          if ! jq -e 'type == "array" and length > 0' ../raw/wra-open-data.json > /dev/null; then
+            echo "::error::raw/wra-open-data.json 不是有內容的 JSON 陣列。"
+            exit 1
+          fi
 
-            curl \
-              --silent \
-              --show-error \
-              --location \
-              --compressed \
-              --connect-timeout 20 \
-              --max-time 180 \
-              --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/150 Safari/537.36" \
-              --header "Accept: application/json,text/plain,*/*" \
-              --header "Accept-Language: zh-TW,zh;q=0.9,en;q=0.8" \
-              --header "Referer: https://data.gov.tw/dataset/36687" \
-              --output wra-open-data.json \
-              "$API_URL" || true
-
-            if [ -s wra-open-data.json ] && jq -e . wra-open-data.json > /dev/null 2>&1; then
-              echo "下載大小：$(wc -c < wra-open-data.json) bytes"
-              exit 0
-            fi
-
-            echo "::warning::第 $ATTEMPT 次下載的內容不是有效 JSON，可能被防護頁攔截。"
-            sleep $((ATTEMPT * 30))
-          done
-
-          echo "::error::重試 5 次後仍拿不到有效 JSON。"
-          exit 1
+          echo "原始檔筆數：$(jq length ../raw/wra-open-data.json)"
 
       - name: 轉換水利署 CCTV 資料
         shell: bash
@@ -77,7 +60,7 @@ jobs:
           import re
           from pathlib import Path
 
-          source_file = Path("wra-open-data.json")
+          source_file = Path("../raw/wra-open-data.json")
           output_file = Path("wra-stations.json")
           temporary_file = Path("wra-stations.json.tmp")
 
@@ -368,7 +351,6 @@ jobs:
           print(f"略過資料：{skipped}")
           PY
 
-          rm -f wra-open-data.json
 
       - name: 驗證正式 JSON
         shell: bash

@@ -1,7 +1,7 @@
-# Download the freeway XML and the Kaohsiung CCTV list from this PC (Taiwan IP)
-# and push them to GitHub. GitHub Actions then converts them into data\*.json.
+# Download the freeway XML, the Kaohsiung CCTV list and the WRA (water) CCTV list
+# from this PC (Taiwan IP) and push them to GitHub. GitHub Actions then converts them into data\*.json.
 #
-# Why local: both government sites time out when GitHub's servers try to connect.
+# Why local: these government sites time out or block GitHub's servers.
 #
 # Run by hand:  powershell -NoProfile -ExecutionPolicy Bypass -File scripts\update-raw-local.ps1
 
@@ -24,6 +24,13 @@ $Sources = @(
         File = "raw\kaohsiung-original.json"
         Git  = "raw/kaohsiung-original.json"
         Kind = "json"
+    },
+    @{
+        Name = "WRA"
+        Url  = "https://opendata.wra.gov.tw/api/v2/f71b74eb-cbe5-42c6-8be5-7500450e7db0?format=JSON&sort=_importdate%20asc&limit=1000"
+        File = "raw\wra-open-data.json"
+        Git  = "raw/wra-open-data.json"
+        Kind = "wra"
     }
 )
 
@@ -46,8 +53,17 @@ function Count-Json($Path) {
     return @($valid | Select-Object -ExpandProperty id -Unique).Count
 }
 
+function Count-Wra($Path) {
+    $text = [System.IO.File]::ReadAllText($Path, [System.Text.Encoding]::UTF8)
+    $data = $text | ConvertFrom-Json
+    if ($data -isnot [System.Array]) { return -1 }
+    $valid = @($data | Where-Object { $_.cameraid -and $_.imageurl })
+    return @($valid | Select-Object -ExpandProperty cameraid -Unique).Count
+}
+
 function Count-Cameras($Kind, $Path) {
     if ($Kind -eq "xml") { return Count-Xml $Path }
+    if ($Kind -eq "wra") { return Count-Wra $Path }
     return Count-Json $Path
 }
 
