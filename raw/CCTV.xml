@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <CCTVList xmlns="http://traffic.transportdata.tw/standard/traffic/schema/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://traffic.transportdata.tw/standard/traffic/schema/">
-	<UpdateTime>2026-11-09T20:05:35+08:00</UpdateTime>
+	<UpdateTime>2026-12-01T10:05:34+08:00</UpdateTime>
 	<UpdateInterval>86400</UpdateInterval>
 	<AuthorityCode>NFB</AuthorityCode>
 	<LinkVersion>25.12.1</LinkVersion>
@@ -1662,17 +1662,35 @@
 			<LocationMile>25K+500</LocationMile>
 		</CCTV>
 		<CCTV>
+			<CCTVID>CCTV-N1-N-33.000-I-五股交流道-台65線</CCTVID>
+			<SubAuthorityCode>NFB-NR</SubAuthorityCode>
+			<LinkID>0000101115010F</LinkID>
+			<VideoStreamURL>https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=13305</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>121.43804</PositionLon>
+			<PositionLat>25.06641</PositionLat>
+			<RoadID>000010</RoadID>
+			<RoadName>國道1號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>N</RoadDirection>
+			<RoadSection>
+				<Start>五股交流道</Start>
+				<End>五股轉接道</End>
+			</RoadSection>
+			<LocationMile>33K+000</LocationMile>
+		</CCTV>
+		<CCTV>
 			<CCTVID>CCTV-N1-N-33.015-O-五股交流道-新五路</CCTVID>
 			<SubAuthorityCode>NFB-NR</SubAuthorityCode>
-			<LinkID>6360450000023H</LinkID>
+			<LinkID>4010710000290F</LinkID>
 			<VideoStreamURL>https://cctvn.freeway.gov.tw/abs2mjpg/bmjpg?camera=13303</VideoStreamURL>
 			<LocationType>1</LocationType>
-			<PositionLon>121.26250834</PositionLon>
-			<PositionLat>24.89718761</PositionLat>
-			<RoadID>636045H</RoadID>
-			<RoadName>永昌路</RoadName>
-			<RoadClass>6</RoadClass>
-			<RoadDirection>N</RoadDirection>
+			<PositionLon>121.437717</PositionLon>
+			<PositionLat>25.0646186</PositionLat>
+			<RoadID>401071</RoadID>
+			<RoadName>107甲</RoadName>
+			<RoadClass>4</RoadClass>
+			<RoadDirection>S</RoadDirection>
 			<RoadSection>
 				<Start>五股交流道</Start>
 				<End>五股轉接道</End>
@@ -12856,24 +12874,6 @@
 				<End>頭屋交流道</End>
 			</RoadSection>
 			<LocationMile>121K+355</LocationMile>
-		</CCTV>
-		<CCTV>
-			<CCTVID>CCTV-N1-S-123.560-M</CCTVID>
-			<SubAuthorityCode>NFB-CR</SubAuthorityCode>
-			<LinkID>0000100012300K</LinkID>
-			<VideoStreamURL>https://cctvc.freeway.gov.tw/abs2mjpg/bmjpg?camera=181</VideoStreamURL>
-			<LocationType>1</LocationType>
-			<PositionLon>120.860728</PositionLon>
-			<PositionLat>24.596039</PositionLat>
-			<RoadID>000010</RoadID>
-			<RoadName>國道1號</RoadName>
-			<RoadClass>0</RoadClass>
-			<RoadDirection>S</RoadDirection>
-			<RoadSection>
-				<Start>頭份交流道</Start>
-				<End>頭屋交流道</End>
-			</RoadSection>
-			<LocationMile>123K+560</LocationMile>
 		</CCTV>
 		<CCTV>
 			<CCTVID>CCTV-N1-S-125-I-ES-1-南下入口</CCTVID>
@@ -27168,6 +27168,24 @@
 			<LocationMile>270K+160</LocationMile>
 		</CCTV>
 		<CCTV>
+			<CCTVID>CCTV-N3-S-271.254-L</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000301052040P</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1105</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.5725</PositionLon>
+			<PositionLat>23.6462</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>S</RoadDirection>
+			<RoadSection>
+				<Start>古坑(南)交流道</Start>
+				<End>古坑服務區</End>
+			</RoadSection>
+			<LocationMile>271K+254</LocationMile>
+		</CCTV>
+		<CCTV>
 			<CCTVID>CCTV-N3-S-271.905-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000300027100P</LinkID>
@@ -27292,6 +27310,24 @@
 				<End>梅山交流道</End>
 			</RoadSection>
 			<LocationMile>279K+027</LocationMile>
+		</CCTV>
+		<CCTV>
+			<CCTVID>CCTV-N3-S-279.395-L</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000301053010Q</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1108</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.5221</PositionLon>
+			<PositionLat>23.5955</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>S</RoadDirection>
+			<RoadSection>
+				<Start>古坑服務區</Start>
+				<End>梅山交流道</End>
+			</RoadSection>
+			<LocationMile>279K+395</LocationMile>
 		</CCTV>
 		<CCTV>
 			<CCTVID>CCTV-N3-S-279-L-E-1</CCTVID>
@@ -27711,7 +27747,7 @@
 			<CCTVID>CCTV-N3-S-297-O-2</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301055000Q</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3096</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3096</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.484331</PositionLon>
 			<PositionLat>23.451158</PositionLat>
@@ -27729,7 +27765,7 @@
 			<CCTVID>CCTV-N3-S-297-O-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301055000Q</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3097</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3097</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.485769</PositionLon>
 			<PositionLat>23.453073</PositionLat>
@@ -27747,7 +27783,7 @@
 			<CCTVID>CCTV-N3-S-297-I-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301055010Q</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3098</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3098</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.484148</PositionLon>
 			<PositionLat>23.450526</PositionLat>
@@ -27765,7 +27801,7 @@
 			<CCTVID>CCTV-N3-S-297-I-2</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301055050Q</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3099</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3099</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.483414</PositionLon>
 			<PositionLat>23.448594</PositionLat>
@@ -27958,6 +27994,24 @@
 				<End>東山服務區</End>
 			</RoadSection>
 			<LocationMile>311K+700</LocationMile>
+		</CCTV>
+		<CCTV>
+			<CCTVID>CCTV-N3-S-311.726-L</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000301057010D</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1122</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.4388</PositionLon>
+			<PositionLat>23.3469</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>S</RoadDirection>
+			<RoadSection>
+				<Start>白河交流道</Start>
+				<End>東山服務區</End>
+			</RoadSection>
+			<LocationMile>311K+726</LocationMile>
 		</CCTV>
 		<CCTV>
 			<CCTVID>CCTV-N3-S-311.744-M</CCTVID>
@@ -28431,7 +28485,7 @@
 			<CCTVID>CCTV-N3-S-334.980-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000300033460D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3105</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3105</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.35072</PositionLon>
 			<PositionLat>23.165945</PositionLat>
@@ -28467,7 +28521,7 @@
 			<CCTVID>CCTV-N3-S-335.070-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000300033500D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3104</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3104</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.348388</PositionLon>
 			<PositionLat>23.165197</PositionLat>
@@ -28552,6 +28606,24 @@
 				<End>善化交流道</End>
 			</RoadSection>
 			<LocationMile>339K+887</LocationMile>
+		</CCTV>
+		<CCTV>
+			<CCTVID>CCTV-N3-S-340-I-WS-2</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000301061050D</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1154</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.3304</PositionLon>
+			<PositionLat>23.1213</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>S</RoadDirection>
+			<RoadSection>
+				<Start>官田系統交流道</Start>
+				<End>善化交流道</End>
+			</RoadSection>
+			<LocationMile>340K+000</LocationMile>
 		</CCTV>
 		<CCTV>
 			<CCTVID>CCTV-N3-S-340-O-NW-2</CCTVID>
@@ -28714,6 +28786,24 @@
 				<End>新化休息站</End>
 			</RoadSection>
 			<LocationMile>347K+065</LocationMile>
+		</CCTV>
+		<CCTV>
+			<CCTVID>CCTV-N3-S-347.208-M</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000300034700D</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1157</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.3226</PositionLon>
+			<PositionLat>23.0618</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>S</RoadDirection>
+			<RoadSection>
+				<Start>新化系統交流道</Start>
+				<End>新化休息站</End>
+			</RoadSection>
+			<LocationMile>347K+208</LocationMile>
 		</CCTV>
 		<CCTV>
 			<CCTVID>CCTV-N3-S-352.922-M</CCTVID>
@@ -29418,6 +29508,24 @@
 			<LocationMile>388K+706</LocationMile>
 		</CCTV>
 		<CCTV>
+			<CCTVID>CCTV-N3-S-390.725-L</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000301066000T</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1175</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.4911</PositionLon>
+			<PositionLat>22.7515</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>S</RoadDirection>
+			<RoadSection>
+				<Start>燕巢系統交流道</Start>
+				<End>九如交流道</End>
+			</RoadSection>
+			<LocationMile>390K+725</LocationMile>
+		</CCTV>
+		<CCTV>
 			<CCTVID>CCTV-N3-S-391-I-WS-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301066000T</LinkID>
@@ -29562,6 +29670,24 @@
 			<LocationMile>398K+838</LocationMile>
 		</CCTV>
 		<CCTV>
+			<CCTVID>CCTV-N3-S-400-I-WS-1</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000301068010T</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1178</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.559</PositionLon>
+			<PositionLat>22.6926</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>S</RoadDirection>
+			<RoadSection>
+				<Start>屏東交流道</Start>
+				<End>長治交流道</End>
+			</RoadSection>
+			<LocationMile>400K+000</LocationMile>
+		</CCTV>
+		<CCTV>
 			<CCTVID>CCTV-N3-S-400.163-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000300040000T</LinkID>
@@ -29632,6 +29758,24 @@
 				<End>麟洛交流道</End>
 			</RoadSection>
 			<LocationMile>407K+286</LocationMile>
+		</CCTV>
+		<CCTV>
+			<CCTVID>CCTV-N3-S-407.968-L</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000300040800T</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1180</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.5359</PositionLon>
+			<PositionLat>22.6352</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>S</RoadDirection>
+			<RoadSection>
+				<Start>麟洛交流道</Start>
+				<End>竹田系統交流道</End>
+			</RoadSection>
+			<LocationMile>407K+968</LocationMile>
 		</CCTV>
 		<CCTV>
 			<CCTVID>CCTV-N3-S-412.520-M</CCTVID>
@@ -29925,7 +30069,7 @@
 			<CCTVID>CCTV-N3-S-424.810-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000300042470T</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3108</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3108</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.530333</PositionLon>
 			<PositionLat>22.488028</PositionLat>
@@ -30555,7 +30699,7 @@
 			<CCTVID>CCTV-N3-N-297-I-EN-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301155020Q</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3092</VideoStreamURL>
+			<VideoStreamURL>http://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3092</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.486964</PositionLon>
 			<PositionLat>23.450815</PositionLat>
@@ -30573,7 +30717,7 @@
 			<CCTVID>CCTV-N3-N-297-O-NW-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301155020Q</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3095</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3095</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.486709</PositionLon>
 			<PositionLat>23.450525</PositionLat>
@@ -30591,7 +30735,7 @@
 			<CCTVID>CCTV-N3-N-297-I-EN-2</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301155050Q</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3093</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3093</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.486678</PositionLon>
 			<PositionLat>23.452645</PositionLat>
@@ -30627,7 +30771,7 @@
 			<CCTVID>CCTV-N3-N-297-O-NW-2</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301155010Q</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3094</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3094</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.484667</PositionLon>
 			<PositionLat>23.45002</PositionLat>
@@ -31005,7 +31149,7 @@
 			<CCTVID>CCTV-N3-N-320.650-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000300132040D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3101</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3101</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.393666</PositionLon>
 			<PositionLat>23.282552</PositionLat>
@@ -31072,6 +31216,24 @@
 				<End>東山服務區</End>
 			</RoadSection>
 			<LocationMile>322K+360</LocationMile>
+		</CCTV>
+		<CCTV>
+			<CCTVID>CCTV-N3-N-322.630-L</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000301158010D</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1132</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.3794</PositionLon>
+			<PositionLat>23.2705</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>N</RoadDirection>
+			<RoadSection>
+				<Start>烏山頭交流道</Start>
+				<End>柳營交流道</End>
+			</RoadSection>
+			<LocationMile>322K+630</LocationMile>
 		</CCTV>
 		<CCTV>
 			<CCTVID>CCTV-N3-N-323.288-M</CCTVID>
@@ -31239,7 +31401,7 @@
 			<CCTVID>CCTV-N3-N-334.570-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000300133400D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3103</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3103</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.356364</PositionLon>
 			<PositionLat>23.167567</PositionLat>
@@ -31257,7 +31419,7 @@
 			<CCTVID>CCTV-N3-N-334.670-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000300133460D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3102</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3102</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.354294</PositionLon>
 			<PositionLat>23.167978</PositionLat>
@@ -31689,7 +31851,7 @@
 			<CCTVID>CCTV-N3-N-357-O-SW-2</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301163000D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3107</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3107</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.326763</PositionLon>
 			<PositionLat>22.976794</PositionLat>
@@ -31707,7 +31869,7 @@
 			<CCTVID>CCTV-N3-N-357-O-SW-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301163000D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3106</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3106</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.327663</PositionLon>
 			<PositionLat>22.975106</PositionLat>
@@ -31828,6 +31990,24 @@
 				<End>關廟服務區</End>
 			</RoadSection>
 			<LocationMile>368K+695</LocationMile>
+		</CCTV>
+		<CCTV>
+			<CCTVID>CCTV-N3-N-369.527-L</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000301164010E</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1163</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.3617</PositionLon>
+			<PositionLat>22.8804</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>N</RoadDirection>
+			<RoadSection>
+				<Start>燕巢系統交流道</Start>
+				<End>田寮交流道</End>
+			</RoadSection>
+			<LocationMile>369K+527</LocationMile>
 		</CCTV>
 		<CCTV>
 			<CCTVID>CCTV-N3-N-372.415-M</CCTVID>
@@ -32172,6 +32352,24 @@
 			<LocationMile>382K+000</LocationMile>
 		</CCTV>
 		<CCTV>
+			<CCTVID>CCTV-N3-N-382.718-ER</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000300138350E</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1166</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.4273</PositionLon>
+			<PositionLat>22.7827</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>N</RoadDirection>
+			<RoadSection>
+				<Start>燕巢系統交流道</Start>
+				<End>田寮交流道</End>
+			</RoadSection>
+			<LocationMile>382K+718</LocationMile>
+		</CCTV>
+		<CCTV>
 			<CCTVID>CCTV-N3-N-383-I-EN-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301165050E</LinkID>
@@ -32514,6 +32712,24 @@
 			<LocationMile>406K+443</LocationMile>
 		</CCTV>
 		<CCTV>
+			<CCTVID>CCTV-N3-N-407.908-L</CCTVID>
+			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
+			<LinkID>0000300140800T</LinkID>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1181</VideoStreamURL>
+			<LocationType>1</LocationType>
+			<PositionLon>120.5364</PositionLon>
+			<PositionLat>22.6355</PositionLat>
+			<RoadID>000030</RoadID>
+			<RoadName>國道3號</RoadName>
+			<RoadClass>0</RoadClass>
+			<RoadDirection>N</RoadDirection>
+			<RoadSection>
+				<Start>竹田系統交流道</Start>
+				<End>麟洛交流道</End>
+			</RoadSection>
+			<LocationMile>407K+908</LocationMile>
+		</CCTV>
+		<CCTV>
 			<CCTVID>CCTV-N3-N-408.736-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000300140800T</LinkID>
@@ -32751,7 +32967,7 @@
 			<CCTVID>CCTV-N3-N-424-L-WS-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000301172010T</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3109</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3109</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.531286</PositionLon>
 			<PositionLat>22.489911</PositionLat>
@@ -32787,7 +33003,7 @@
 			<CCTVID>CCTV-N3-N-424.380-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000300142400T</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3110</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3110</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.529865</PositionLon>
 			<PositionLat>22.492265</PositionLat>
@@ -33129,7 +33345,7 @@
 			<CCTVID>CCTV-N8-E-9-L</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000801104010D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3111</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3111</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.280877</PositionLon>
 			<PositionLat>23.064724</PositionLat>
@@ -33147,7 +33363,7 @@
 			<CCTVID>CCTV-N8-E-9-O-2</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000801004020D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3114</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3114</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.27701</PositionLon>
 			<PositionLat>23.063585</PositionLat>
@@ -33165,7 +33381,7 @@
 			<CCTVID>CCTV-N8-E-9-O-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000801004010D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3115</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3115</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.277723</PositionLon>
 			<PositionLat>23.06411</PositionLat>
@@ -33219,7 +33435,7 @@
 			<CCTVID>CCTV-N8-E-15.500-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000800001500D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3117</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3117</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.33165</PositionLon>
 			<PositionLat>23.061489</PositionLat>
@@ -33345,7 +33561,7 @@
 			<CCTVID>CCTV-N8-W-9-I-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000801104030D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3113</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3113</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.277585</PositionLon>
 			<PositionLat>23.065033</PositionLat>
@@ -33381,7 +33597,7 @@
 			<CCTVID>CCTV-N8-W-9-L</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>6163110000040D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3112</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3112</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.281409</PositionLon>
 			<PositionLat>23.063354</PositionLat>
@@ -33435,7 +33651,7 @@
 			<CCTVID>CCTV-N8-W-15.300-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0000800101500D</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3116</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3116</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.330274</PositionLon>
 			<PositionLat>23.062556</PositionLat>
@@ -33507,7 +33723,7 @@
 			<CCTVID>CCTV-N10-E-0.900-L</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0001000000000E</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3121</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3121</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.31999</PositionLon>
 			<PositionLat>22.678438</PositionLat>
@@ -33525,7 +33741,7 @@
 			<CCTVID>CCTV-N10-E-WN-O-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0001001002000E</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3119</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3119</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.326473</PositionLon>
 			<PositionLat>22.675225</PositionLat>
@@ -33759,7 +33975,7 @@
 			<CCTVID>CCTV-N10-E-12.650-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0001000001230E</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3123</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3123</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.369075</PositionLon>
 			<PositionLat>22.7547</PositionLat>
@@ -33777,7 +33993,7 @@
 			<CCTVID>CCTV-N10-E-13.150-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0001000001300E</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3124</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3124</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.373718</PositionLon>
 			<PositionLat>22.757254</PositionLat>
@@ -33849,7 +34065,7 @@
 			<CCTVID>CCTV-N10-E-23-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0001001006000E</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3125</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3125</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.454781</PositionLon>
 			<PositionLat>22.797224</PositionLat>
@@ -33993,7 +34209,7 @@
 			<CCTVID>CCTV-N10-E-33-L-N-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0001001008000E</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3128</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3128</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.495638</PositionLon>
 			<PositionLat>22.868832</PositionLat>
@@ -34065,7 +34281,7 @@
 			<CCTVID>CCTV-N10-W-NW-I-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0001001102030E</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3120</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3120</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.327051</PositionLon>
 			<PositionLat>22.675698</PositionLat>
@@ -34119,7 +34335,7 @@
 			<CCTVID>CCTV-N10-W-7.060-M</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0001000100700E</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3122</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3122</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.360107</PositionLon>
 			<PositionLat>22.705978</PositionLat>
@@ -34461,7 +34677,7 @@
 			<CCTVID>CCTV-N10-W-23-2</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0001001106000E</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3126</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3126</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.458171</PositionLon>
 			<PositionLat>22.79857</PositionLat>
@@ -34479,7 +34695,7 @@
 			<CCTVID>CCTV-N10-W-23-1</CCTVID>
 			<SubAuthorityCode>NFB-SR</SubAuthorityCode>
 			<LinkID>0001001106020E</LinkID>
-			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?cacame=3127</VideoStreamURL>
+			<VideoStreamURL>https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3127</VideoStreamURL>
 			<LocationType>1</LocationType>
 			<PositionLon>120.453911</PositionLon>
 			<PositionLat>22.79773</PositionLat>
