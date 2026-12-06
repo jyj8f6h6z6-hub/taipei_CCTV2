@@ -1,6 +1,6 @@
 {
   "count": 108,
-  "sourceCount": 143,
+  "sourceCount": 145,
   "results": [
     {
       "id": "rental-cc27f1a62bd9e34c",
@@ -1515,7 +1515,7 @@
       "source": "臺北市政府工務局水利工程處（水情租賃 CCTV）"
     }
   ],
-  "unmatchedCount": 17,
+  "unmatchedCount": 19,
   "unmatched": [
     {
       "name": "南湖大橋",
@@ -1551,6 +1551,13 @@
       "streamUrl": "https://stream.nvr.taifo.com.tw/hls/uv929mt41um2/index.m3u8",
       "imageUrl": "https://stream.nvr.taifo.com.tw/camera/screenshot/N102/d36da89b-0237-4d95-b928-60d4ecfcd7df.jpg",
       "lookupKey": "望星橋"
+    },
+    {
+      "name": "雙溪復興橋",
+      "category": "磺港溪、磺溪及雙溪",
+      "streamUrl": "https://stream.nvr.taifo.com.tw/hls/3t6hlvmtg2yn/index.m3u8",
+      "imageUrl": "https://stream.nvr.taifo.com.tw/camera/screenshot/N108/f0c1865e-17cc-4765-a7e6-69deddbd9f44.jpg",
+      "lookupKey": "雙溪復興橋"
     },
     {
       "name": "雙溪士林橋下游",
@@ -1635,6 +1642,13 @@
       "streamUrl": "https://video.nvr.taifo.com.tw/memfs/063946ca-1ceb-4bdb-94a2-a9782e581174.m3u8",
       "imageUrl": "https://video.nvr.taifo.com.tw/memfs/063946ca-1ceb-4bdb-94a2-a9782e581174.jpg",
       "lookupKey": "西園路二段52巷"
+    },
+    {
+      "name": "潭美街215號",
+      "category": "公園或沉砂池",
+      "streamUrl": "https://stream.nvr.taifo.com.tw/hls/t2k3p4qkucsp/index.m3u8",
+      "imageUrl": "https://stream.nvr.taifo.com.tw/camera/screenshot/N109/fee745bf-77d4-4e1c-9b17-a311f967e52f.jpg",
+      "lookupKey": "潭美街215號"
     }
   ],
   "unusedCoordinateCount": 5,
