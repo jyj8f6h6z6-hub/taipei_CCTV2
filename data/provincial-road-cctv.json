@@ -1,11 +1,11 @@
 {
    "metadata" : {
       "authorityCode" : "THB",
-      "generatedAt" : "2026-12-07T01:14:08Z",
+      "generatedAt" : "2026-12-08T06:26:55Z",
       "skipped" : 0,
       "source" : "交通部公路局",
       "sourceUpdateInterval" : "86400",
-      "sourceUpdateTime" : "2026-12-07T09:10:26+08:00",
+      "sourceUpdateTime" : "2026-12-08T14:10:28+08:00",
       "sourceUrl" : "https://cctv-maintain.thb.gov.tw/opendataCCTVs.xml",
       "total" : 2358
    },
@@ -25890,13 +25890,13 @@
          "district" : "",
          "id" : "CCTV-42-0090-103-005",
          "key" : "provincial-CCTV-42-0090-103-005",
-         "linkId" : "3000900110318G",
+         "linkId" : "6314530600020G",
          "locationType" : "2",
          "name" : "省道 CCTV CCTV-42-0090-103-005",
          "source" : "交通部公路局",
-         "streamUrl" : "https://cctv-ss07.thb.gov.tw:443/T9-103K+580",
+         "streamUrl" : "https://cctv-ss07.thb.gov.tw:443/T9-103K+200",
          "type" : "provincial",
-         "url" : "https://cctv-ss07.thb.gov.tw:443/T9-103K+580",
+         "url" : "https://cctv-ss07.thb.gov.tw:443/T9-103K+200",
          "x" : 121.84012,
          "y" : 24.595515
       },
