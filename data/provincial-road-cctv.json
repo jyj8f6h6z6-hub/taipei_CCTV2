@@ -1,13 +1,13 @@
 {
    "metadata" : {
       "authorityCode" : "THB",
-      "generatedAt" : "2026-12-14T08:36:11Z",
+      "generatedAt" : "2026-12-15T14:41:01Z",
       "skipped" : 0,
       "source" : "交通部公路局",
       "sourceUpdateInterval" : "86400",
-      "sourceUpdateTime" : "2026-12-14T16:10:10+08:00",
+      "sourceUpdateTime" : "2026-12-15T22:10:13+08:00",
       "sourceUrl" : "https://cctv-maintain.thb.gov.tw/opendataCCTVs.xml",
-      "total" : 2366
+      "total" : 2372
    },
    "results" : [
       {
@@ -19708,6 +19708,21 @@
       {
          "city" : "",
          "district" : "",
+         "id" : "CCTV-34-0200-129-001",
+         "key" : "provincial-CCTV-34-0200-129-001",
+         "linkId" : "3002000013309E",
+         "locationType" : "6",
+         "name" : "省道 CCTV CCTV-34-0200-129-001",
+         "source" : "交通部公路局",
+         "streamUrl" : "https://cctv-ss05.thb.gov.tw:443/T20-105-24K+330",
+         "type" : "provincial",
+         "url" : "https://cctv-ss05.thb.gov.tw:443/T20-105-24K+330",
+         "x" : 120.916953,
+         "y" : 23.276864
+      },
+      {
+         "city" : "",
+         "district" : "",
          "id" : "CCTV-34-0270-003-002",
          "key" : "provincial-CCTV-34-0270-003-002",
          "linkId" : "3002700100379E",
@@ -31078,6 +31093,21 @@
       {
          "city" : "",
          "district" : "",
+         "id" : "CCTV-51-0610-218-001",
+         "key" : "provincial-CCTV-51-0610-218-001",
+         "linkId" : "1006100121130P",
+         "locationType" : "6",
+         "name" : "省道 CCTV CCTV-51-0610-218-001",
+         "source" : "交通部公路局",
+         "streamUrl" : "https://cctv-ss06.thb.gov.tw:443/T61-218K+576",
+         "type" : "provincial",
+         "url" : "https://cctv-ss06.thb.gov.tw:443/T61-218K+576",
+         "x" : 120.27227,
+         "y" : 23.772
+      },
+      {
+         "city" : "",
+         "district" : "",
          "id" : "CCTV-51-0610-220-002",
          "key" : "provincial-CCTV-51-0610-220-002",
          "linkId" : "1006100021330P",
@@ -31194,6 +31224,21 @@
          "url" : "https://cctv-ss06.thb.gov.tw:443/T61-230K+100",
          "x" : 120.19601,
          "y" : 23.71223
+      },
+      {
+         "city" : "",
+         "district" : "",
+         "id" : "CCTV-51-0610-232-001",
+         "key" : "provincial-CCTV-51-0610-232-001",
+         "linkId" : "1006100022429P",
+         "locationType" : "6",
+         "name" : "省道 CCTV CCTV-51-0610-232-001",
+         "source" : "交通部公路局",
+         "streamUrl" : "https://cctv-ss06.thb.gov.tw:443/T61-232K+000",
+         "type" : "provincial",
+         "url" : "https://cctv-ss06.thb.gov.tw:443/T61-232K+000",
+         "x" : 120.18118,
+         "y" : 23.70421
       },
       {
          "city" : "",
@@ -32023,6 +32068,21 @@
       {
          "city" : "",
          "district" : "",
+         "id" : "CCTV-52-0610-249-001",
+         "key" : "provincial-CCTV-52-0610-249-001",
+         "linkId" : "3001700110464P",
+         "locationType" : "6",
+         "name" : "省道 CCTV CCTV-52-0610-249-001",
+         "source" : "交通部公路局",
+         "streamUrl" : "https://cctv-ss06.thb.gov.tw:443/T61-249K+376",
+         "type" : "provincial",
+         "url" : "https://cctv-ss06.thb.gov.tw:443/T61-249K+376",
+         "x" : 120.16455,
+         "y" : 23.56045
+      },
+      {
+         "city" : "",
+         "district" : "",
          "id" : "CCTV-52-0610-257-001",
          "key" : "provincial-CCTV-52-0610-257-001",
          "linkId" : "3001700011328Q",
@@ -32154,6 +32214,21 @@
          "url" : "https://cctv-ss06.thb.gov.tw:443/T61-272K+420",
          "x" : 120.15516,
          "y" : 23.373
+      },
+      {
+         "city" : "",
+         "district" : "",
+         "id" : "CCTV-52-0610-274-001",
+         "key" : "provincial-CCTV-52-0610-274-001",
+         "linkId" : "1006100126630Q",
+         "locationType" : "6",
+         "name" : "省道 CCTV CCTV-52-0610-274-001",
+         "source" : "交通部公路局",
+         "streamUrl" : "https://cctv-ss06.thb.gov.tw:443/T61-274K+081",
+         "type" : "provincial",
+         "url" : "https://cctv-ss06.thb.gov.tw:443/T61-274K+081",
+         "x" : 120.15556,
+         "y" : 23.35806
       },
       {
          "city" : "",
@@ -32754,6 +32829,21 @@
          "url" : "https://cctv-ss06.thb.gov.tw:443/T61-280K+000",
          "x" : 120.14928,
          "y" : 23.30596
+      },
+      {
+         "city" : "",
+         "district" : "",
+         "id" : "CCTV-53-0610-282-001",
+         "key" : "provincial-CCTV-53-0610-282-001",
+         "linkId" : "1006100027529D",
+         "locationType" : "6",
+         "name" : "省道 CCTV CCTV-53-0610-282-001",
+         "source" : "交通部公路局",
+         "streamUrl" : "https://cctv-ss06.thb.gov.tw:443/T61-282K+644",
+         "type" : "provincial",
+         "url" : "https://cctv-ss06.thb.gov.tw:443/T61-282K+644",
+         "x" : 120.13292,
+         "y" : 23.28802
       },
       {
          "city" : "",
