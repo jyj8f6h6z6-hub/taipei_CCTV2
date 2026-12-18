@@ -1,6 +1,6 @@
 {
   "count": 108,
-  "sourceCount": 145,
+  "sourceCount": 147,
   "results": [
     {
       "id": "rental-cc27f1a62bd9e34c",
@@ -591,13 +591,13 @@
       "source": "臺北市政府工務局水利工程處（水情租賃 CCTV）"
     },
     {
-      "id": "rental-fea73a1f6b0936f0",
+      "id": "rental-1bce8a68af1fec24",
       "name": "淡水1號(外)",
       "x": 121.4957176,
       "y": 25.0390704,
-      "url": "https://video.nvr.taifo.com.tw/memfs/d372b51a-08fb-4501-8b7d-bbea9313b7e7.jpg",
-      "imageUrl": "https://video.nvr.taifo.com.tw/memfs/d372b51a-08fb-4501-8b7d-bbea9313b7e7.jpg",
-      "streamUrl": "https://video.nvr.taifo.com.tw/memfs/d372b51a-08fb-4501-8b7d-bbea9313b7e7.m3u8",
+      "url": "https://stream.nvr.taifo.com.tw/camera/screenshot/N001/4e8d25d0-434c-4bfe-b420-2c3b1637dbaf.jpg",
+      "imageUrl": "https://stream.nvr.taifo.com.tw/camera/screenshot/N001/4e8d25d0-434c-4bfe-b420-2c3b1637dbaf.jpg",
+      "streamUrl": "https://stream.nvr.taifo.com.tw/hls/y3oalhtfs3k/index.m3u8",
       "type": "water-rental",
       "category": "淡水河",
       "coordinateKind": "water",
@@ -605,13 +605,13 @@
       "source": "臺北市政府工務局水利工程處（水情租賃 CCTV）"
     },
     {
-      "id": "rental-c0c8b686d2e8141b",
+      "id": "rental-00e8ad9fe0d8ae23",
       "name": "淡水2號(外)",
       "x": 121.4995,
       "y": 25.041526,
-      "url": "https://video.nvr.taifo.com.tw/memfs/ac50e53f-9f52-421a-8549-1cc57154cc1c.jpg",
-      "imageUrl": "https://video.nvr.taifo.com.tw/memfs/ac50e53f-9f52-421a-8549-1cc57154cc1c.jpg",
-      "streamUrl": "https://video.nvr.taifo.com.tw/memfs/ac50e53f-9f52-421a-8549-1cc57154cc1c.m3u8",
+      "url": "https://stream.nvr.taifo.com.tw/camera/screenshot/N002/28b4496a-5970-4603-9a5b-3465af95070d.jpg",
+      "imageUrl": "https://stream.nvr.taifo.com.tw/camera/screenshot/N002/28b4496a-5970-4603-9a5b-3465af95070d.jpg",
+      "streamUrl": "https://stream.nvr.taifo.com.tw/hls/zv8peh0h7a6/index.m3u8",
       "type": "water-rental",
       "category": "淡水河",
       "coordinateKind": "water",
@@ -1515,7 +1515,7 @@
       "source": "臺北市政府工務局水利工程處（水情租賃 CCTV）"
     }
   ],
-  "unmatchedCount": 19,
+  "unmatchedCount": 20,
   "unmatched": [
     {
       "name": "南湖大橋",
@@ -1649,6 +1649,13 @@
       "streamUrl": "https://stream.nvr.taifo.com.tw/hls/t2k3p4qkucsp/index.m3u8",
       "imageUrl": "https://stream.nvr.taifo.com.tw/camera/screenshot/N109/fee745bf-77d4-4e1c-9b17-a311f967e52f.jpg",
       "lookupKey": "潭美街215號"
+    },
+    {
+      "name": "福林治水園區(上池)",
+      "category": "公園或沉砂池",
+      "streamUrl": "https://stream.nvr.taifo.com.tw/hls/vlqn73mq5h7b/index.m3u8",
+      "imageUrl": "https://stream.nvr.taifo.com.tw/camera/screenshot/N110/95b90e2c-b5f9-4b74-ae62-105af50e2e7b.jpg",
+      "lookupKey": "福林治水園區(上池)"
     }
   ],
   "unusedCoordinateCount": 5,
