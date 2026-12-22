@@ -1515,7 +1515,7 @@
       "source": "臺北市政府工務局水利工程處（水情租賃 CCTV）"
     }
   ],
-  "unmatchedCount": 20,
+  "unmatchedCount": 21,
   "unmatched": [
     {
       "name": "南湖大橋",
@@ -1656,6 +1656,13 @@
       "streamUrl": "https://stream.nvr.taifo.com.tw/hls/vlqn73mq5h7b/index.m3u8",
       "imageUrl": "https://stream.nvr.taifo.com.tw/camera/screenshot/N110/95b90e2c-b5f9-4b74-ae62-105af50e2e7b.jpg",
       "lookupKey": "福林治水園區(上池)"
+    },
+    {
+      "name": "福林治水園區(下池)",
+      "category": "公園或沉砂池",
+      "streamUrl": "https://stream.nvr.taifo.com.tw/hls/r47v0p5hkbki/index.m3u8",
+      "imageUrl": "https://stream.nvr.taifo.com.tw/camera/screenshot/N111/8e3b35fc-c87e-45c2-91e1-9ba197fa05f8.jpg",
+      "lookupKey": "福林治水園區(下池)"
     }
   ],
   "unusedCoordinateCount": 5,
