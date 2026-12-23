@@ -1235,13 +1235,13 @@
       "source": "臺北市政府工務局水利工程處（水情租賃 CCTV）"
     },
     {
-      "id": "rental-2b13db8919b14f0d",
+      "id": "rental-29bed1692f337d94",
       "name": "內溝溪-04-往涼亭方向",
       "x": 121.6227051,
       "y": 25.0743597,
-      "url": "https://video.nvr.taifo.com.tw/memfs/7db07779-33e4-4c4c-a3f5-5510920254bc.jpg",
-      "imageUrl": "https://video.nvr.taifo.com.tw/memfs/7db07779-33e4-4c4c-a3f5-5510920254bc.jpg",
-      "streamUrl": "https://video.nvr.taifo.com.tw/memfs/7db07779-33e4-4c4c-a3f5-5510920254bc.m3u8",
+      "url": "https://stream.nvr.taifo.com.tw/camera/screenshot/N066/5597fdc5-5485-4300-abca-633fcd582717.jpg",
+      "imageUrl": "https://stream.nvr.taifo.com.tw/camera/screenshot/N066/5597fdc5-5485-4300-abca-633fcd582717.jpg",
+      "streamUrl": "https://stream.nvr.taifo.com.tw/hls/zjk3xcgsmcqz/index.m3u8",
       "type": "water-rental",
       "category": "內溝溪及大坑四分溪",
       "coordinateKind": "water",
